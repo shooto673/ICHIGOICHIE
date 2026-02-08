@@ -1,0 +1,19 @@
+# ICHIGO ICHIE アクティビティデータCSVテンプレート
+# カラム説明:
+# name - アクティビティ名（英語）
+# name_ja - アクティビティ名（日本語）
+# area - エリア
+# address - 住所
+# latitude - 緯度
+# longitude - 経度
+# category - カテゴリ（Cultural, Art, Food Tour, Nature, Shopping, Entertainment等）
+# nearby_halal_info - 近くのハラル対応情報
+# duration_minutes - 所要時間（分）
+# description_en - 英語説明文
+# description_ja - 日本語説明文
+# google_maps_url - Google MapsのURL
+# image_url - 画像URL
+name,name_ja,area,address,latitude,longitude,category,nearby_halal_info,duration_minutes,description_en,description_ja,google_maps_url,image_url
+Senso-ji Temple Visit,浅草寺参拝,Asakusa,東京都台東区浅草2-3-1,35.7148,139.7967,Cultural,Naritaya Halal Ramen within 5 min walk,90,Visit Tokyo's oldest and most famous Buddhist temple. Walk through the iconic Kaminarimon gate and Nakamise shopping street.,東京最古の仏教寺院を訪問。雷門や仲見世通りを散策。,https://maps.google.com/?cid=sensoji,
+Meiji Shrine & Harajuku,明治神宮＆原宿,Harajuku,東京都渋谷区代々木神園町1-1,35.6764,139.6993,Cultural,Tokyo Camii mosque within 15 min walk,120,Experience the serene Meiji Shrine set in a lush forest. Then explore the trendy Harajuku neighborhood.,緑豊かな森の中にある明治神宮を参拝後、トレンディな原宿エリアを散策。,https://maps.google.com/?cid=meijijingu,
+TeamLab Borderless,チームラボボーダレス,Odaiba,東京都江東区青海1-3-8,35.6264,139.7836,Art,Halal food court in DiverCity Tokyo Plaza nearby,150,Immersive digital art museum with interactive exhibits that respond to your presence.,体験型デジタルアートミュージアム。インタラクティブな展示が楽しめる。,https://maps.google.com/?cid=teamlab,

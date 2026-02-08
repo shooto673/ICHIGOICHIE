@@ -1,0 +1,68 @@
+rules_version = '2';
+
+// ICHIGO ICHIE Firestoreセキュリティルール
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // 管理者判定ヘルパー関数
+    function isAdmin() {
+      return request.auth != null
+             && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == "admin";
+    }
+
+    // 認証済みユーザー判定
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // 本人確認
+    function isOwner(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+
+    // レストランコレクション: 全ユーザー読み取り可、管理者のみ書き込み可
+    match /restaurants/{restaurantId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // モスクコレクション: 全ユーザー読み取り可、管理者のみ書き込み可
+    match /mosques/{mosqueId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // アクティビティコレクション: 全ユーザー読み取り可、管理者のみ書き込み可
+    match /activities/{activityId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // レビューコレクション: 認証済みユーザーが作成可、自分のレビューのみ編集/削除可
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow create: if isAuthenticated()
+                    && request.resource.data.user_id == request.auth.uid;
+      allow update, delete: if isAuthenticated()
+                            && resource.data.user_id == request.auth.uid;
+    }
+
+    // ユーザーコレクション: 自分のデータのみ読み書き可
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // 保存済み旅程プラン: 自分のプランのみ読み書き可
+    match /savedPlans/{planId} {
+      allow read, write: if isAuthenticated()
+                         && resource.data.user_id == request.auth.uid;
+      allow create: if isAuthenticated()
+                    && request.resource.data.user_id == request.auth.uid;
+    }
+
+    // レート制限用コレクション（Cloud Functionsが管理）
+    match /rateLimits/{docId} {
+      allow read, write: if false;
+    }
+  }
+}

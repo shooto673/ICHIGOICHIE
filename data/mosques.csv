@@ -1,0 +1,18 @@
+# ICHIGO ICHIE モスクデータCSVテンプレート
+# カラム説明:
+# name - モスク名
+# address - 住所
+# latitude - 緯度
+# longitude - 経度
+# area - エリア
+# capacity - 収容人数
+# has_wudu - ウドゥ施設の有無（true/false）
+# has_women_section - 女性セクションの有無（true/false）
+# friday_prayer - 金曜礼拝の有無（true/false）
+# phone - 電話番号
+# website - WebサイトURL
+# google_maps_url - Google MapsのURL
+name,address,latitude,longitude,area,capacity,has_wudu,has_women_section,friday_prayer,phone,website,google_maps_url
+Tokyo Camii & Turkish Culture Center,東京都渋谷区大山町1-19,35.6654,139.6835,Yoyogi,1200,true,true,true,03-5790-0760,https://tokyocamii.org,https://maps.google.com/?cid=tokyocamii
+Otsuka Masjid,東京都豊島区南大塚3-42-7,35.7289,139.7287,Otsuka,200,true,true,true,03-3971-9250,,https://maps.google.com/?cid=otsukamasjid
+Asakusa Mosque (Masjid Al-Falah),東京都台東区寿3-11-3,35.7103,139.7926,Asakusa,80,true,true,true,,,https://maps.google.com/?cid=asakusamosque

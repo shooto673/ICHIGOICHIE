@@ -1,0 +1,118 @@
+{
+  "collections": {
+    "restaurants": {
+      "description": "ハラル/ビーガン/ベジタリアン対応レストラン情報",
+      "fields": {
+        "name": { "type": "string", "description": "店舗名（英語）" },
+        "name_ja": { "type": "string", "description": "店舗名（日本語）" },
+        "area": { "type": "string", "description": "エリア（Asakusa, Shinjuku等）" },
+        "address": { "type": "string", "description": "住所" },
+        "latitude": { "type": "number", "description": "緯度" },
+        "longitude": { "type": "number", "description": "経度" },
+        "location": { "type": "GeoPoint", "description": "Firestore GeoPoint" },
+        "geohash": { "type": "string", "description": "Geohash（位置情報検索用）" },
+        "cuisine": { "type": "string", "description": "料理ジャンル" },
+        "halal_label": { "type": "string", "description": "ハラルラベル: Certified / Muslim-friendly / Pork-free" },
+        "certification_body": { "type": "string", "description": "認証機関名（Certifiedの場合）" },
+        "price_range": { "type": "string", "description": "価格帯: ¥ / ¥¥ / ¥¥¥" },
+        "phone": { "type": "string", "description": "電話番号" },
+        "website": { "type": "string", "description": "WebサイトURL" },
+        "google_maps_url": { "type": "string", "description": "Google MapsのURL" },
+        "description_en": { "type": "string", "description": "英語説明文" },
+        "description_ja": { "type": "string", "description": "日本語説明文" },
+        "tags": { "type": "array<string>", "description": "タグ配列" },
+        "image_url": { "type": "string", "description": "画像URL" },
+        "rating_avg": { "type": "number", "description": "平均評価（0-5）" },
+        "review_count": { "type": "number", "description": "レビュー数" },
+        "created_at": { "type": "timestamp", "description": "作成日時" },
+        "updated_at": { "type": "timestamp", "description": "更新日時" }
+      }
+    },
+    "mosques": {
+      "description": "モスク・礼拝スペース情報",
+      "fields": {
+        "name": { "type": "string", "description": "モスク名" },
+        "address": { "type": "string", "description": "住所" },
+        "latitude": { "type": "number", "description": "緯度" },
+        "longitude": { "type": "number", "description": "経度" },
+        "location": { "type": "GeoPoint", "description": "Firestore GeoPoint" },
+        "geohash": { "type": "string", "description": "Geohash" },
+        "area": { "type": "string", "description": "エリア" },
+        "capacity": { "type": "number", "description": "収容人数" },
+        "has_wudu": { "type": "boolean", "description": "ウドゥ施設の有無" },
+        "has_women_section": { "type": "boolean", "description": "女性セクションの有無" },
+        "friday_prayer": { "type": "boolean", "description": "金曜礼拝の有無" },
+        "phone": { "type": "string", "description": "電話番号" },
+        "website": { "type": "string", "description": "WebサイトURL" },
+        "google_maps_url": { "type": "string", "description": "Google MapsのURL" },
+        "created_at": { "type": "timestamp", "description": "作成日時" },
+        "updated_at": { "type": "timestamp", "description": "更新日時" }
+      }
+    },
+    "activities": {
+      "description": "観光アクティビティ情報",
+      "fields": {
+        "name": { "type": "string", "description": "アクティビティ名（英語）" },
+        "name_ja": { "type": "string", "description": "アクティビティ名（日本語）" },
+        "area": { "type": "string", "description": "エリア" },
+        "address": { "type": "string", "description": "住所" },
+        "latitude": { "type": "number", "description": "緯度" },
+        "longitude": { "type": "number", "description": "経度" },
+        "location": { "type": "GeoPoint", "description": "Firestore GeoPoint" },
+        "geohash": { "type": "string", "description": "Geohash" },
+        "category": { "type": "string", "description": "カテゴリ" },
+        "nearby_halal_info": { "type": "string", "description": "近くのハラル対応情報" },
+        "duration_minutes": { "type": "number", "description": "所要時間（分）" },
+        "description_en": { "type": "string", "description": "英語説明文" },
+        "description_ja": { "type": "string", "description": "日本語説明文" },
+        "google_maps_url": { "type": "string", "description": "Google MapsのURL" },
+        "image_url": { "type": "string", "description": "画像URL" },
+        "created_at": { "type": "timestamp", "description": "作成日時" },
+        "updated_at": { "type": "timestamp", "description": "更新日時" }
+      }
+    },
+    "reviews": {
+      "description": "ユーザーレビュー",
+      "fields": {
+        "restaurant_id": { "type": "string", "description": "レストランドキュメントID" },
+        "user_id": { "type": "string", "description": "投稿ユーザーUID" },
+        "rating": { "type": "number", "description": "評価（1-5）" },
+        "comment": { "type": "string", "description": "自由コメント" },
+        "template_ids": { "type": "array<string>", "description": "テンプレートコメントID配列" },
+        "template_texts": { "type": "array<string>", "description": "テンプレートコメントテキスト配列" },
+        "photos": { "type": "array<string>", "description": "画像URL配列" },
+        "created_at": { "type": "timestamp", "description": "投稿日時" },
+        "updated_at": { "type": "timestamp", "description": "更新日時" }
+      }
+    },
+    "users": {
+      "description": "ユーザープロフィール",
+      "fields": {
+        "display_name": { "type": "string", "description": "表示名" },
+        "email": { "type": "string", "description": "メールアドレス" },
+        "photo_url": { "type": "string", "description": "プロフィール画像URL" },
+        "dietary": { "type": "string", "description": "食事制限: Halal / Vegan / Vegetarian / Pork-free" },
+        "language": { "type": "string", "description": "言語設定: en / ja / id / ms" },
+        "prayer_method": { "type": "string", "description": "礼拝時間計算方法: MWL / ISNA等" },
+        "role": { "type": "string", "description": "ユーザーロール: user / admin" },
+        "created_at": { "type": "timestamp", "description": "作成日時" },
+        "updated_at": { "type": "timestamp", "description": "更新日時" }
+      }
+    },
+    "savedPlans": {
+      "description": "保存済み旅程プラン",
+      "fields": {
+        "user_id": { "type": "string", "description": "ユーザーUID" },
+        "plan": { "type": "map", "description": "旅程プランJSON" },
+        "request": { "type": "map", "description": "生成時のリクエストパラメータ" },
+        "created_at": { "type": "timestamp", "description": "作成日時" }
+      }
+    },
+    "rateLimits": {
+      "description": "レート制限管理（Cloud Functions内部使用）",
+      "fields": {
+        "requests": { "type": "array<number>", "description": "リクエストタイムスタンプ配列" }
+      }
+    }
+  }
+}

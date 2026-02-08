@@ -1,0 +1,23 @@
+# ICHIGO ICHIE レストランデータCSVテンプレート
+# カラム説明:
+# name - 店舗名（英語）
+# name_ja - 店舗名（日本語）
+# area - エリア（Asakusa, Shinjuku, Shibuya, Ueno, Akihabara, Roppongi, Ginza等）
+# address - 住所
+# latitude - 緯度
+# longitude - 経度
+# cuisine - 料理ジャンル（Ramen, Yakiniku, Sushi, Indian, Turkish, Indonesian等）
+# halal_label - ハラルラベル（Certified / Muslim-friendly / Pork-free）
+# certification_body - 認証機関名（Certifiedの場合のみ）
+# price_range - 価格帯（¥ / ¥¥ / ¥¥¥）
+# phone - 電話番号
+# website - WebサイトURL
+# google_maps_url - Google MapsのURL
+# description_en - 英語説明文
+# description_ja - 日本語説明文
+# tags - タグ（カンマ区切り）
+# image_url - 画像URL
+name,name_ja,area,address,latitude,longitude,cuisine,halal_label,certification_body,price_range,phone,website,google_maps_url,description_en,description_ja,tags,image_url
+Naritaya Halal Ramen,成田屋 ハラールラーメン,Asakusa,東京都台東区浅草1-39-13,35.7148,139.7967,Ramen,Certified,Japan Halal Association,¥,03-5830-3366,https://naritaya.jp,https://maps.google.com/?cid=naritaya,Halal certified ramen shop near Senso-ji Temple. Famous for their rich tonkotsu-style halal ramen.,浅草寺近くのハラール認証ラーメン店。濃厚なとんこつ風ハラールラーメンが人気。,"Halal Certified,Japanese,Ramen,Asakusa",
+Gyumon Halal Yakiniku,牛門 ハラール焼肉,Shinjuku,東京都新宿区歌舞伎町1-6-12,35.6938,139.7034,Yakiniku,Certified,Malaysia Halal Corporation,¥¥,03-6457-3829,https://gyumon.com,https://maps.google.com/?cid=gyumon,Premium halal yakiniku restaurant in Shinjuku. All meat is halal certified with high-quality wagyu options.,新宿の本格ハラール焼肉店。全てのお肉がハラール認証済みで和牛も楽しめます。,"Halal Certified,Japanese,Yakiniku,Wagyu",
+Kerala Kitchen,ケララキッチン,Ueno,東京都台東区上野4-6-8,35.7089,139.7745,Indian,Muslim-friendly,,,¥,03-3831-2200,,https://maps.google.com/?cid=keralakitchen,Authentic South Indian restaurant with many vegetarian and halal options. No pork or alcohol used.,本格的な南インド料理店。ベジタリアン・ハラール対応メニューが豊富。豚肉・アルコール不使用。,"Muslim-friendly,Indian,Vegetarian,Curry",
